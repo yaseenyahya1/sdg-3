@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}HealthForward{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'sdg3app/css/style.css' %}">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo">
+                <span class="logo-mark">+</span>
+                <span class="logo-text">HealthForward</span>
+            </div>
+            <nav class="main-nav">
+                <a href="{% url 'home' %}" class="nav-link">Home</a>
+                <a href="{% url 'about' %}" class="nav-link">About</a>
+                <a href="{% url 'register' %}" class="nav-link nav-link-cta">Join Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-sdg">SDG 3 &mdash; Good Health and Well-being</p>
+            <p class="footer-copy">&copy; 2026 HealthForward. University of Cyberjaya.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

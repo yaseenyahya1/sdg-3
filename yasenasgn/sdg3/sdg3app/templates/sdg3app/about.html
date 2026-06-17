@@ -1,0 +1,95 @@
+{% extends 'sdg3app/base.html' %}
+{% load static %}
+
+{% block title %}About - HealthForward{% endblock %}
+
+{% block content %}
+
+<section class="page-banner">
+    <div class="container">
+        <div class="section-eyebrow">About Us</div>
+        <h1 class="page-title">Our Mission</h1>
+        <p class="page-subtitle">HealthForward is a student-led initiative to raise awareness about SDG 3: Good Health and Well-being.</p>
+    </div>
+</section>
+
+<section class="section section-light">
+    <div class="container container-two-col">
+        <div class="col-text">
+            <div class="section-eyebrow">Who We Are</div>
+            <h2 class="section-heading">A platform built for awareness</h2>
+            <p>HealthForward was created as part of a University of Cyberjaya initiative to promote the United Nations Sustainable Development Goals. We focus specifically on SDG Goal 3, which is dedicated to ensuring good health and well-being for people of all ages across the world.</p>
+            <p>Our goal is simple: inform, inspire, and involve. We believe that awareness is the first step toward action, and action is what drives real change.</p>
+        </div>
+        <div class="col-visual">
+            <div class="about-box">
+                <p class="about-box-quote">"Health is not just the absence of disease. It is a state of complete physical, mental, and social well-being."</p>
+                <p class="about-box-source">— World Health Organization</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-plain">
+    <div class="container">
+        <div class="section-eyebrow">What We Do</div>
+        <h2 class="section-heading">Our Focus Areas</h2>
+
+        <div class="focus-grid">
+            <div class="focus-item">
+                <div class="focus-number">A</div>
+                <h3 class="focus-title">Awareness</h3>
+                <p class="focus-text">We share facts, statistics, and stories about global health challenges to educate the public on how widespread the problem is.</p>
+            </div>
+            <div class="focus-item">
+                <div class="focus-number">B</div>
+                <h3 class="focus-title">Community</h3>
+                <p class="focus-text">We build a community of individuals who care about health equity and want to make a difference in their local and global communities.</p>
+            </div>
+            <div class="focus-item">
+                <div class="focus-number">C</div>
+                <h3 class="focus-title">Action</h3>
+                <p class="focus-text">We provide practical ways for people to get involved, from volunteering to health campaigns and awareness drives on campus and beyond.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-dark">
+    <div class="container">
+        <div class="section-eyebrow light">The SDG Goals</div>
+        <h2 class="section-heading light">SDG 3 Targets We Support</h2>
+        <div class="target-list">
+            <div class="target-item">
+                <span class="target-code">3.1</span>
+                <p class="target-text">Reduce the global maternal mortality ratio to less than 70 per 100,000 live births.</p>
+            </div>
+            <div class="target-item">
+                <span class="target-code">3.2</span>
+                <p class="target-text">End preventable deaths of newborns and children under 5 years of age.</p>
+            </div>
+            <div class="target-item">
+                <span class="target-code">3.3</span>
+                <p class="target-text">End epidemics of AIDS, tuberculosis, malaria and neglected tropical diseases.</p>
+            </div>
+            <div class="target-item">
+                <span class="target-code">3.4</span>
+                <p class="target-text">Reduce premature mortality from non-communicable diseases by one third.</p>
+            </div>
+            <div class="target-item">
+                <span class="target-code">3.8</span>
+                <p class="target-text">Achieve universal health coverage including financial risk protection.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-cta">
+    <div class="container container-center">
+        <h2 class="section-heading">Ready to take action?</h2>
+        <p class="section-intro">Register your interest and join the HealthForward community today.</p>
+        <a href="{% url 'register' %}" class="btn-primary">Register Now</a>
+    </div>
+</section>
+
+{% endblock %}

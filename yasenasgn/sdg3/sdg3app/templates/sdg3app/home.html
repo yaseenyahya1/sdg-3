@@ -1,0 +1,94 @@
+{% extends 'sdg3app/base.html' %}
+{% load static %}
+
+{% block title %}HealthForward - SDG 3: Good Health and Well-being{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-inner">
+        <div class="hero-tag">SDG Goal 3</div>
+        <h1 class="hero-heading">Good Health.<br>For Everyone.</h1>
+        <p class="hero-sub">Millions of people worldwide still lack access to basic healthcare. HealthForward is here to raise awareness, share knowledge, and connect people who care.</p>
+        <a href="{% url 'register' %}" class="btn-primary">Get Involved</a>
+    </div>
+    <div class="hero-stat-block">
+        <div class="stat-item">
+            <span class="stat-number">4.5B</span>
+            <span class="stat-label">People lack full healthcare coverage</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <span class="stat-number">3.6M</span>
+            <span class="stat-label">Deaths from preventable diseases yearly</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <span class="stat-number">SDG 3</span>
+            <span class="stat-label">United Nations Goal by 2030</span>
+        </div>
+    </div>
+</section>
+
+<!-- What Is SDG 3 -->
+<section class="section section-light">
+    <div class="container">
+        <div class="section-eyebrow">What We Stand For</div>
+        <h2 class="section-heading">Understanding SDG 3</h2>
+        <p class="section-intro">The United Nations' Sustainable Development Goal 3 aims to ensure healthy lives and promote well-being for all at all ages. This means reducing child mortality, fighting disease, and making healthcare accessible worldwide.</p>
+
+        <div class="card-row">
+            <div class="card card-accent-green">
+                <div class="card-icon">&#9654;</div>
+                <h3 class="card-title">Reduce Child Mortality</h3>
+                <p class="card-text">End preventable deaths of newborns and children under 5 years of age.</p>
+            </div>
+            <div class="card card-accent-navy">
+                <div class="card-icon">&#9654;</div>
+                <h3 class="card-title">Fight Disease</h3>
+                <p class="card-text">End AIDS, tuberculosis, malaria and other communicable diseases by 2030.</p>
+            </div>
+            <div class="card card-accent-amber">
+                <div class="card-icon">&#9654;</div>
+                <h3 class="card-title">Universal Healthcare</h3>
+                <p class="card-text">Achieve universal health coverage and access to safe medicines for all.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why It Matters -->
+<section class="section section-dark">
+    <div class="container">
+        <div class="section-eyebrow light">Why It Matters</div>
+        <h2 class="section-heading light">Health is a human right</h2>
+        <p class="section-intro light">When people are healthy, communities grow stronger. When communities are strong, nations thrive. SDG 3 is not just a health goal — it is the foundation of every other development goal.</p>
+
+        <div class="fact-list">
+            <div class="fact-item">
+                <span class="fact-num">01</span>
+                <p class="fact-text">Every 2 seconds, someone in the world dies from a disease that could have been prevented with proper healthcare.</p>
+            </div>
+            <div class="fact-item">
+                <span class="fact-num">02</span>
+                <p class="fact-text">Mental health disorders affect 1 in 8 people globally, yet fewer than half receive treatment.</p>
+            </div>
+            <div class="fact-item">
+                <span class="fact-num">03</span>
+                <p class="fact-text">Access to clean water and sanitation directly reduces disease rates by up to 80% in affected communities.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section section-cta">
+    <div class="container container-center">
+        <h2 class="section-heading">Be Part of the Change</h2>
+        <p class="section-intro">Join the HealthForward community. Register your interest and help us spread awareness for SDG 3.</p>
+        <a href="{% url 'register' %}" class="btn-primary">Register Now</a>
+    </div>
+</section>
+
+{% endblock %}
